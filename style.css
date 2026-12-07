@@ -1,0 +1,35 @@
+
+
+body {
+  
+  background-color: #FED77C;
+}
+
+main{
+}
+
+div{
+    background-color: #0F0C07;
+    color: #B7B5B4;
+    width: 600px;
+}
+
+table{
+  display: flex;
+  gap: 1rem;
+}
+
+input[id="email"]:focus{
+  border: 3.2px solid blue;
+}
+
+h2{
+  text-shadow: 0 0 10px blue;
+}
+
+div p{
+  color: blue;
+  background: red;
+}
+
+
