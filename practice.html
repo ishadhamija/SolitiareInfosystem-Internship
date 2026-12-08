@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>semantic html exmaple</title>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+
+      header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        background-color: black;
+        color: white;
+        padding: 15px;
+        text-align: center;
+        z-index: 1000;
+      }
+
+      nav {
+        margin-top: 70px;
+        background-color: white;
+        padding: 10px;
+        text-align: center;
+      }
+
+      nav a {
+        margin: 0 10px;
+        text-decoration: none;
+        color: #333;
+      }
+
+      section{
+        flex: 1;
+        padding: 20px;
+      }
+
+      footer{
+        padding: 7px;
+        text-align: center;
+        background-color: black;
+        color: white;
+        text-transform: uppercase;
+      }
+
+      /* div{ */
+        /* background-color: palevioletred; */
+      
+      /* div:hover{ 
+        transition: scale 0.3 ease;
+        background: linear-gradient(85deg,  black, gray); */
+      
+
+      input[id="email"]:focus{
+        border: 4px solid blue;
+      }
+
+      input[id="password"]:focus{
+        border: 4px solid palevioletred;
+      }
+
+      input{
+        padding: 20px;
+      }
+
+      /* list */
+      li:first-child{
+        color: aqua;
+      }
+
+      li:last-child{
+        color: palevioletred;
+      }
+
+      li::after{
+        content: "s";
+
+      }
+
+      li::before{
+        content: "A";
+      }
+
+      #introduction::before{
+        content: "H";
+        font-size: 200px;
+        color: peru;
+        text-shadow: 0 0 10px peru;
+
+      }
+
+      /* traffic-light */
+      #traffic-light{
+        border: 2px solid black;
+        height: 330px;
+        width: 200px;
+        border-radius: 11px;
+        display: flex;
+        align-items: center;
+        background-color: black;
+        color: white;
+        justify-content: space-between;
+        flex-direction: column;
+        overflow: hidden;
+      }
+
+
+      #traffic-light p{
+        gap: 5px;
+      }
+
+      #traffic-light h2{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      #light-red{
+        border: none;
+        border-radius: 50%;
+        background-color: red;
+        color: white;
+        padding: 5px;
+        height: 51px;
+        width: 51px;
+      }
+      #light-green{
+        border: none;
+        border-radius: 50%;
+        background-color: green;
+        color: white;
+        padding: 5px;
+        height: 51px;
+        width: 51px;
+      }
+      #light-yellow{
+        border: none;
+        border-radius: 50%;
+        background-color: yellow;
+        color: white;
+        padding: 5px;
+        height: 51px;
+        width: 51px;
+      }
+
+      #pole{
+        background-color: black;
+        height: 200px;
+        width: 70px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-left: 61px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>my website</h1>
+    </header>
+
+    <nav>
+      <a href="#">home</a>
+      <a href="#">about</a>
+      <a href="#">contact</a>
+    </nav>
+
+    <section>
+      <h2>hi</h2>
+      <p>this is a para</p>
+
+      <div id="traffic-light">
+        <h2>Traffic light</h2>
+        <p id="light-red"></p>
+        <p id="light-green"></p>
+        <p id="light-yellow"></p>
+      </div>
+
+      <div id="pole">
+
+      </div>
+
+
+      <!-- list -->
+      <ol>
+        <li>aastha</li>
+        <li>age : 24</li>
+        <li>home : bangalore</li>
+        <li>married</li>
+        <li>kids : 0</li>
+        <li>adhar : 090809</li>
+        <li>pan no. : 809</li>
+        <li>mobile no. : 098709787</li>
+        <li>working : yes</li>
+      </ol>
+
+      <p id="introduction">i i am isha </p>
+    </section>
+
+   
+
+    <form action="">
+        <input id="email"  type="email" placeholder="enter email">
+        <input id="password" type="password" placeholder="enter pswd">
+    </form>
+
+    <footer>
+      <p>this is footer</p>
+    </footer>
+  </body>
+</html>

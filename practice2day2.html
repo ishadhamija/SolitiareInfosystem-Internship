@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+        #bg-image{
+            background: url("Images/cat-image.jpg");
+            height: 100px;
+            width: 100px;
+            background-position: center;
+        }
+
+        #inside-image{
+            height: 700px;
+            width: 600px;
+            /* background-color: palevioletred; */
+            background-size: cover;
+            /* overflow: hidden; */
+            /* background-position: center; */
+            background-attachment: fixed;
+
+        }
+        #inside-image img{
+
+        }
+
+        #new-div{
+            background-color: blueviolet;
+            height: 700px;
+            width: 700px;
+            overflow: hidden;
+        }
+
+        #new-div img{
+            height: 30px;
+            width: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div id="bg-image"></div>
+    <div id="inside-image">
+        <img src="Images/dog-image.jpg" alt="">
+    </div>
+    
+    <div id="new-div">
+        <img src="Images/dog-image.jpg" alt="">
+    </div>
+    
+</body>
+</html>
