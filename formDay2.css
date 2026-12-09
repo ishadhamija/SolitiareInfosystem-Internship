@@ -17,6 +17,7 @@ table{
     border-spacing: 0 35px;
     justify-content: center;
     padding: 30px 100px;
+    border-radius: 7px;
 }
 
 #login{
@@ -27,6 +28,12 @@ table{
 #email , #password{
     padding: 17px;
     width: 300px;
+    border-radius: 7px;
+    border: 1px solid gray;
+}
+
+#checkbox{
+    border-spacing: 0 0 !important;
 }
 
 #button{
