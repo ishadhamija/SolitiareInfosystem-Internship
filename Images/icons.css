@@ -1,0 +1,39 @@
+body {
+  background-color: whitesmoke;
+  padding: 20px 50px;
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  font-size: 170px;
+  border-radius: 11px;
+}
+
+#btn-2 {
+  background-color: #4187c3;
+  color: whitesmoke;
+  border: none;
+}
+
+#btn-3 {
+  background-color: #59b15a;
+  border: none;
+
+  color: whitesmoke;
+}
+#btn-4 {
+  background-color: #58bad7;
+  color: whitesmoke;
+  border: none;
+}
+#btn-5 {
+  background-color: #e8a94c;
+  color: whitesmoke;
+  border: none;
+}
+#btn-6 {
+  background-color: #d2504e;
+  color: whitesmoke;
+  border: none;
+}

@@ -1,0 +1,102 @@
+html{
+    background-color: #174A9C;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    height: 100%;
+}
+
+body{
+    background-color: whitesmoke;
+    align-items: center;
+    padding: 10px 0 10px 0;
+    height: 90%;
+    width: 45%;
+    margin-left: 430px;
+    margin-top: 20px;
+}
+
+h4{
+    display: flex;
+    justify-content: center;
+    font-size: 25px;
+    color: #174A9C;
+}
+
+p{
+    display: flex;
+    justify-content: center;
+    margin-top: -33px;
+    font-size: 17px;
+    color: #174A9C;
+    font-weight: 500;
+}
+#heading-2{
+    display: flex;
+    justify-content: center;
+    margin-top: -7px;
+    color: #174A9C;
+}
+
+#image-div{
+    border: 1px solid gray;
+    height: 200px;
+    width: 200px;
+    margin: 0 auto;
+    color: #174A9C;
+}
+
+#details{
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 19px;
+    color: #174A9C;
+    font-weight: 500;
+}
+
+input{
+    border-bottom: 1px solid gray;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    width: 281px;
+    color: black;
+}
+
+input:focus{
+    outline: none;
+}
+
+footer{
+    margin-top: 70px;
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    color: #174A9C;
+    font-weight: bold;
+}
+
+#right-div{
+    display: flex;
+}
+
+footer #right-content{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+
+
+footer #right-div #right-content::after{
+    content: "";
+    width: 70px;
+    background-color: gray;
+    height: 1px;
+    transform: rotate(90deg);
+    margin-left: -30px;
+    margin-right: -30px;
+    margin-top: 26px;
+    
+} 

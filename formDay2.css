@@ -32,10 +32,6 @@ table{
     border: 1px solid gray;
 }
 
-#checkbox{
-    border-spacing: 0 0 !important;
-}
-
 #button{
     margin-left: 130px;
     padding: 10px 17px;
