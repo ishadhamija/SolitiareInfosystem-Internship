@@ -42,6 +42,8 @@ p{
     width: 200px;
     margin: 0 auto;
     color: #174A9C;
+    background: url(Images/IDcard-photo.jpg);
+    background-position: center;
 }
 
 #details{
@@ -88,12 +90,17 @@ footer #right-content{
     font-weight: bold;
 }
 
+#right-content-2{
+    font-size: 15px;
+    color: rgb(163, 161, 161);
+}
+
 
 
 footer #right-div #right-content::after{
     content: "";
     width: 70px;
-    background-color: gray;
+    background-color: rgb(63, 63, 63);
     height: 1px;
     transform: rotate(90deg);
     margin-left: -30px;
