@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Positions</title>
+    <style>
+        body{
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            padding: 20px;
+            color: white;
+        }
+
+        #first3-divs{
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        #div-1{
+            height: 150px;
+            width: 150px;
+            background-color: red;
+        }
+        #div-2{
+            height: 150px;
+            width: 150px;
+            background-color: blue;
+        }
+        #div-3{
+            height: 150px;
+            width: 150px;
+            background-color: blueviolet;
+        }
+        #div-4{
+            height: 150px;
+            width: 150px;
+            background-color: aquamarine;
+            position: relative;
+            left: 300px;
+        }
+        #div-5{
+            height: 150px;
+            width: 150px;
+            background-color: brown;
+        }
+        #div-6{
+            height: 150px;
+            width: 150px;
+            background-color: cadetblue;
+        }
+        #div-7{
+            height: 150px;
+            width: 150px;
+            background-color: crimson;
+            position: absolute;
+            left: 300px;
+            top: 1050px;
+
+        }
+        #div-8{
+            height: 150px;
+            width: 150px;
+            background-color: green;
+        }
+    </style>
+</head>
+<body>
+    <div id="first3-divs">
+        <div id="div-1">1</div>
+        <div id="div-2">2</div>
+        <div id="div-3">3</div>
+    </div>
+    <div id="div-4">4</div>
+    <div id="div-5">5</div>
+    <div id="div-6">6</div>
+    <div id="div-7">7</div>
+    <div id="div-8">8</div>
+</body>
+</html>

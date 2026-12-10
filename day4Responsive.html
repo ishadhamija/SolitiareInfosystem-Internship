@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive</title>
+    <style>
+      .myDiv {
+        height: 200px;
+        width: 200px;
+        background-color: red;
+      }
+
+      /* phones */
+      @media (max-width: 600px) {
+        .myDiv {
+          background: url("Images/cat-image.jpg");
+        }
+      }
+
+      @media (min-width:601px) and (max-width: 1024px){
+        .myDiv{
+            background: url("Images/Barmer-image.jpg");
+        }
+      }
+
+      /* desktop */
+      @media (min-width: 1025px){
+        .myDiv{
+            background: url("Images/Bikaner-image.jpg");
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <div class="myDiv"></div>
+    </div>
+  </body>
+</html>

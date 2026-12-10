@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+    height: 1500px;
+}
+
+.navbar {
+    background-color: lightblue;
+    padding: 20px;
+
+    position: sticky;
+    top: 0;
+}
+
+.content {
+    height: 1200px;
+    background-color: lightyellow;
+    padding: 20px;
+}
+</style>
+</head>
+<body>
+
+<div class="navbar">
+    I am a Sticky Navbar!
+</div>
+
+<div class="content">
+    <h2>Scroll Down</h2>
+    <p>Keep scrolling to see the sticky effect.</p>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Positions</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: space-between;
+        }
+        #div-1{
+            background-color: red;
+            height: 200px;
+            width: 200px;
+            position: relative;
+        }
+        #div-2{
+            background-color: blue;
+            height: 200px;
+            width: 200px;
+        }
+        #div-3{
+            background-color: purple;
+            height: 200px;
+            width: 200px;
+        }
+        #div-4{
+            background-color: aquamarine;
+             height: 200px;
+            width: 200px;
+        }
+
+        #div1-child{
+            background-color: pink;
+            height: 100px;
+            width: 100px;
+            position: absolute;
+            left: 70px;
+            top: 50px;
+        }
+    </style>
+</head>
+<body>
+    <div id="div-1">
+        <div id="div1-child"></div>
+
+    </div>
+    <div id="div-2"></div>
+    <div id="div-3"></div>
+    <div id="div-4"></div>
+</body>
+</html>
