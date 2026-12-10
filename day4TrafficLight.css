@@ -1,0 +1,65 @@
+/* upper part of traffic light */
+#upper-part{
+    background-color: black;
+    height: 400px;
+    width: 200px;
+    margin: 0 auto;
+    border-radius: 7px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    padding-top: 40px;
+    align-items: center;
+}
+
+#red{
+    border-radius: 50%;
+    height: 90px;
+    width: 90px;
+    background-color: red; 
+}
+
+#yellow{
+    border-radius: 50%;
+    height: 90px;
+    width: 90px;
+    background-color: yellow; 
+}
+
+#green{
+    border-radius: 50%;
+    height: 90px;
+    width: 90px;
+    background-color: green; 
+}
+
+#lower-part{
+    background-color: black;
+    height: 200px;
+    width: 60px;
+    margin: 0 auto;
+}
+
+#btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+    margin-top: 30px;
+}
+
+button{
+    padding: 10px 20px;
+    border-radius: 7px;
+    border: none;
+    background-color: orangered;
+    color: wheat;
+}
+
+button:hover{
+    background-color: white;
+    color: orangered;
+    border: 2px solid orangered;
+    transition: all 0.5s ease;
+}
+
